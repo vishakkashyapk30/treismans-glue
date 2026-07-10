@@ -2,7 +2,7 @@
 
 ### Validation of a Gamified Selective Attention Task Against a Laboratory Standard
 > **A Mixed-Design Behavioral Study**
-> **Team 4rp3n4s** — Ananya Kasavajhala · Rohit Jeswanth · Vishak Kashyap K
+> **Vishak Kashyap K**
 
 > *Named after Anne Treisman's metaphor that attention acts as the "glue" binding individual features into perceived objects — the core theoretical foundation of this study.*
 
@@ -193,13 +193,9 @@ All analyses were performed in **Python 3** using `pingouin`, `scipy`, `statsmod
 
 ---
 
-## Team Contributions
+## Author
 
-| Member | Contributions |
-|--------|--------------|
-| **Ananya Kasavajhala** | Descriptive analysis, theory and interpretation of performance patterns, report integration |
-| **Rohit Jeswanth** | Data preprocessing, feature extraction, inferential statistical analysis (correlation, ANOVA, t-tests), code and repository integration |
-| **Vishak Kashyap K** | Level-wise analysis, reliability analysis, supporting visualisations, verification of statistical outputs |
+**Vishak Kashyap K** — Analysis, implementation, and repository.
 
 ---
 
