@@ -1,7 +1,10 @@
-# Validation of a Gamified Selective Attention Task Against a Laboratory Standard
+# treismans-glue
 
+### Validation of a Gamified Selective Attention Task Against a Laboratory Standard
 > **A Mixed-Design Behavioral Study**
 > **Team 4rp3n4s** — Ananya Kasavajhala · Rohit Jeswanth · Vishak Kashyap K
+
+> *Named after Anne Treisman's metaphor that attention acts as the "glue" binding individual features into perceived objects — the core theoretical foundation of this study.*
 
 ---
 
